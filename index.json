@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "packages": [
+    {
+      "id": "funo.core",
+      "name": "Funo Core",
+      "version": "1.0.0",
+      "description": "Базовые помощники: clamp, sign, average, square и проверки чисел.",
+      "kind": "funo",
+      "author": "vanyachickenganidanya-lgtm",
+      "source_url": "https://raw.githubusercontent.com/vanyachickenganidanya-lgtm/funo_libsOFFICAL/main/packages/funo.core/funo.core.funpkg",
+      "sha256": "37ca89c958365a5f880c6628ff72d7aae5db057c70eae5b4b41f8b9049f06770",
+      "verified": true
+    },
+    {
+      "id": "funo.hello",
+      "name": "Hello Funo",
+      "version": "1.0.0",
+      "description": "Пример официальной библиотеки с функцией greet.",
+      "kind": "funo",
+      "author": "vanyachickenganidanya-lgtm",
+      "source_url": "https://raw.githubusercontent.com/vanyachickenganidanya-lgtm/funo_libsOFFICAL/main/packages/funo.hello/funo.hello.funpkg",
+      "sha256": "088e956f163be8aecc6e1386e0502a21b7f248e3ef24893f15ac2ff4cfc95f2d",
+      "verified": true
+    },
+    {
+      "id": "funo.math",
+      "name": "Funo Math",
+      "version": "1.0.0",
+      "description": "Математика: abs, max, min, gcd, factorial, fibonacci, power.",
+      "kind": "funo",
+      "author": "vanyachickenganidanya-lgtm",
+      "source_url": "https://raw.githubusercontent.com/vanyachickenganidanya-lgtm/funo_libsOFFICAL/main/packages/funo.math/funo.math.funpkg",
+      "sha256": "a29ebdf44667a2ca8e24b7831c2a4ae0c9c5cad3d0631ca786a382c8a455fb4e",
+      "verified": true
+    },
+    {
+      "id": "funo.minecraft",
+      "name": "Funo Minecraft",
+      "version": "1.0.0",
+      "description": "Адаптер Minecraft: точка входа мода для Fabric и Forge.",
+      "kind": "minecraft",
+      "author": "vanyachickenganidanya-lgtm",
+      "source_url": "https://raw.githubusercontent.com/vanyachickenganidanya-lgtm/funo_libsOFFICAL/main/packages/funo.minecraft/funo.minecraft.funpkg",
+      "sha256": "502da276c9fb1ef49617c8ed40b78ff1cfa6d2eabd2fb2bae1c17dd77f025f1e",
+      "verified": true
+    },
+    {
+      "id": "funo.minecraft.fabric",
+      "name": "Funo Minecraft Fabric",
+      "version": "1.0.0",
+      "description": "Адаптер Fabric: готовый блок on start и шаблон мода.",
+      "kind": "minecraft",
+      "author": "vanyachickenganidanya-lgtm",
+      "source_url": "https://raw.githubusercontent.com/vanyachickenganidanya-lgtm/funo_libsOFFICAL/main/packages/funo.minecraft.fabric/funo.minecraft.fabric.funpkg",
+      "sha256": "614116e5d7217f12db466214ee2241042839c7a53743389581a5ce54534ecda6",
+      "verified": true
+    },
+    {
+      "id": "funo.minecraft.forge",
+      "name": "Funo Minecraft Forge",
+      "version": "1.0.0",
+      "description": "Адаптер Forge: готовый блок on start и шаблон мода.",
+      "kind": "minecraft",
+      "author": "vanyachickenganidanya-lgtm",
+      "source_url": "https://raw.githubusercontent.com/vanyachickenganidanya-lgtm/funo_libsOFFICAL/main/packages/funo.minecraft.forge/funo.minecraft.forge.funpkg",
+      "sha256": "6cadfef66216f859df6e43b1d5b0374f2084e009685761da984f7c8053b6dc3e",
+      "verified": true
+    },
+    {
+      "id": "funo.strings",
+      "name": "Funo Strings",
+      "version": "1.0.0",
+      "description": "Строки: upper, lower, trim, length, concat, repeat_text.",
+      "kind": "funo",
+      "author": "vanyachickenganidanya-lgtm",
+      "source_url": "https://raw.githubusercontent.com/vanyachickenganidanya-lgtm/funo_libsOFFICAL/main/packages/funo.strings/funo.strings.funpkg",
+      "sha256": "d3a755913dc4008a2b2eabae58847706c26bdef3851270233445495c6a2bc943",
+      "verified": true
+    }
+  ]
+}

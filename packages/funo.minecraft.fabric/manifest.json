@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "funo.minecraft.fabric",
+  "name": "Funo Minecraft Fabric",
+  "version": "1.0.0",
+  "kind": "minecraft",
+  "author": "vanyachickenganidanya-lgtm",
+  "description": "Адаптер Fabric: готовый блок on start и шаблон мода.",
+  "license": "MIT",
+  "dependencies": []
+}

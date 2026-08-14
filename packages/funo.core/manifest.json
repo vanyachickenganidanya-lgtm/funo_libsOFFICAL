@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "funo.core",
+  "name": "Funo Core",
+  "version": "1.0.0",
+  "kind": "funo",
+  "author": "vanyachickenganidanya-lgtm",
+  "description": "Базовые помощники: clamp, sign, average, square и проверки чисел.",
+  "license": "MIT",
+  "dependencies": []
+}

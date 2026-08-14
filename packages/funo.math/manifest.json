@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "funo.math",
+  "name": "Funo Math",
+  "version": "1.0.0",
+  "kind": "funo",
+  "author": "vanyachickenganidanya-lgtm",
+  "description": "Математика: abs, max, min, gcd, factorial, fibonacci, power.",
+  "license": "MIT",
+  "dependencies": []
+}

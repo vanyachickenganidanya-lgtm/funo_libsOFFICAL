@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "funo.hello",
+  "name": "Hello Funo",
+  "version": "1.0.0",
+  "kind": "funo",
+  "author": "vanyachickenganidanya-lgtm",
+  "description": "Пример официальной библиотеки с функцией greet.",
+  "license": "MIT",
+  "dependencies": []
+}

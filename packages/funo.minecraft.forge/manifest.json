@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "funo.minecraft.forge",
+  "name": "Funo Minecraft Forge",
+  "version": "1.0.0",
+  "kind": "minecraft",
+  "author": "vanyachickenganidanya-lgtm",
+  "description": "Адаптер Forge: готовый блок on start и шаблон мода.",
+  "license": "MIT",
+  "dependencies": []
+}

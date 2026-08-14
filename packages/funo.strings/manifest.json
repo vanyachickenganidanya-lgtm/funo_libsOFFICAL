@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "funo.strings",
+  "name": "Funo Strings",
+  "version": "1.0.0",
+  "kind": "funo",
+  "author": "vanyachickenganidanya-lgtm",
+  "description": "Строки: upper, lower, trim, length, concat, repeat_text.",
+  "license": "MIT",
+  "dependencies": []
+}

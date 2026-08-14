@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "funo.minecraft",
+  "name": "Funo Minecraft",
+  "version": "1.0.0",
+  "kind": "minecraft",
+  "author": "vanyachickenganidanya-lgtm",
+  "description": "Адаптер Minecraft: точка входа мода для Fabric и Forge.",
+  "license": "MIT",
+  "dependencies": []
+}
